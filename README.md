@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [ccl-libs/vector](https://github.com/ccl-libs/vector). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # Vector
 
 A lightweight, header-only dynamic array implementation for C++11 and later.
